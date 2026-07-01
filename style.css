@@ -5,187 +5,116 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 .container{
-    height: 90vh;
-}
-.headingpara h2{
-    font-weight: 50;
-}
-.headingpara{
-    border: 2px solid black;
-    border: none;
-    text-align: center;
-    margin: 10px;
-    padding: 10px;
-}
-.headingpara p{
-    margin-top: 20px;
-}
-.box .image img{
-    border: 2px solid black;
-    height: 500px;
-    border: none;
-}
-.box{
     display: flex;
-    justify-content: space-evenly;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    padding: 2%;
 }
-
-.formbox form input{
-    border: 1px solid rgb(219, 216, 216);
-    border-radius: 5px;
-    height: 50px;
-    width: 400px;
-    margin: 10px;
-    padding-left: 50px;
-    display: block;
+h2{
+    font-weight: 100;
 }
-button{
-    border: none;
-    width: 150px;
-    height: 40px;
+h2,p{
+    text-align: center;
+    margin-bottom: 1%;
+}
+.box-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
     align-items: center;
-    cursor: pointer;
+    flex-wrap:wrap;  
+}
+.image-box{
+    width: 50%;
+}
+.form-box{
+    width: 50%;
+}
+.image-box img{
+    width: 80%;
+}
+form .input-box{
+    display: flex;
+    align-items: center;
+    border: 1px solid rgb(190, 189, 189);
+    width: 80%;
+    margin-bottom: 3%;
+    border-radius: 5px;
+    overflow: hidden;
+}
+form .input-box input{
+    outline: none;
+    border: none;
+    padding: 2%;
+    width: 100%;
+    font-size: 1em;
+}
+form .input-box i{
+    width: 60px;
+    text-align: center;
+    color: rgb(131, 130, 130);
+    border-right: 1px solid rgb(190, 189, 189);
+}
+.btn-group{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.btn-group button{
+    width: 40%;
+    height: 6vh;
     border-radius: 5px;
 }
-.sub{
-    margin-left: 55px;
-    background-color: chocolate;
+.btn-group .submit{
+    background-color: rgb(229, 122, 45);
+    font-size: 1em;
+    border: none;
+}
+.btn-group .cancel{
+    background-color: rgb(244, 225, 212);
+    font-size: 1em;
+    border: 2px solid rgb(229, 122, 45);
+}
+.btn-group .submit:hover{
+    background-color: rgb(143, 60, 0);
     color: white;
+    cursor: pointer;
 }
-.formbox{
-    margin-top: 60px;
+.btn-group .cancel:hover{
+    background-color: rgb(210, 170, 142);
+    cursor: pointer;
 }
-.cancel{
-    border: 1px solid chocolate;
-}
-.sub:hover{
-    background-color: rgb(139, 64, 9);
-}
-.cancel:hover{
-    background-color: white
-}
-.formbox form input:focus{
-    outline: none;
-    border: 2px solid chocolate;
-}
-.input-box{
-    position: relative;
-}
-.input-box i{
-    position: absolute;
-    width: 70px;
-    margin-top: 14px;
-}
-sup{
-    color: red;
-    font-size: large;
-}
-@media(max-width:1130px){
-    .box{
-        display: flex;
-        justify-content: center;
-    }
-}
-@media(max-width:1109px){
-    .box .image img{
-        height: 400px;
-    }
-}
-@media(max-width:841px){
-    .box{
+@media(max-width:649px){
+    .box-container{
         display: flex;
         flex-direction: column;
-        align-items: center;
     }
-    .formbox{
-        margin-top: 0;
-    }
+    .btn-group{
+    display: flex;
+    flex-direction: column;
 }
-@media(max-width:419px){
-    .box .image img{
-        height: 350px;
-        margin-left: 30px;
-    }
-    .formbox{
-        margin-left: 20px;
-    }
-    .headingpara{
-        margin-left: 50px;
-    }
-    h2{
-        font-size: 20px;
-    }
-    p{
-        font-size: 15px;
-    }
+.btn-group button{
+    width: 125%;
 }
-@media(max-width:396px){
-    .box .image img{
-        height: 250px;
-        margin-left: 10px;
-    }
-    .formbox .input-box input{
-        width: 300px;
-    }
+form .input-box{
+    width: 100%;
+}
+}
+@media(max-width:328px){
     h2{
         font-size: 15px;
     }
     p{
-        font-size: 12px;
-    }
-    .formbox{
-        margin-left: 30px;
-    }
-    button{
-        width: 100px;
-    }
-}
-@media(max-width:284px){
-    .box .image img{
-        height: 150px;
-        margin-left: 5px;
-    }
-    .formbox .input-box input{
-        width: 200px;
-    }
-    h2{
-        font-size: 12px;
-    }
-    p{
-        font-size: 10px;
-    }
-    .formbox{
-        margin-left: 30px;
-    }
-    button{
-        width: 50px;
-    }
-}
-@media(max-width:238px){
-    h2{
         font-size: 10px;
     }
 }
-@media(max-width:220px){
+@media(max-width:204px){
     h2{
-        font-size: 8px;
+        font-size: 11px;
     }
     p{
-        font-size: 8px;
-    }
-}
-@media(max-width:190px){
-    h2{
-        font-size: 6px;
-    }
-    p{
-        font-size: 6px;
-    }
-    .formbox .input-box input{
-        width: 150px;
-        margin-right: 50px;
-    }
-    button{
-        width: 40px;
+        font-size: 7px;
     }
 }
