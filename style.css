@@ -102,6 +102,11 @@ form .input-box{
     width: 100%;
 }
 }
+@media(max-width:403px){
+    form .input-box input{
+        font-size: 0.5em;
+    }
+}
 @media(max-width:328px){
     h2{
         font-size: 15px;
@@ -110,11 +115,14 @@ form .input-box{
         font-size: 10px;
     }
 }
-@media(max-width:204px){
+@media(max-width:239px){
     h2{
         font-size: 11px;
     }
     p{
         font-size: 7px;
+    }
+    form .input-box input{
+        font-size: 0.3em;
     }
 }
